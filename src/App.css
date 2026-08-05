@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #0f172a;
+}
+
+nav h2 {
+  font-size: 24px;
+}
+
+nav div {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero-text {
+  max-width: 750px;
+}
+
+.intro {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 80px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-buttons a {
+  padding: 12px 22px;
+  border: 1px solid white;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-buttons a:hover {
+  background: white;
+  color: #0f172a;
+}
+
+/* SECTIONS */
+
+.content-section {
+  min-height: 100vh;
+  padding: 100px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-section > h2 {
+  font-size: 45px;
+  margin-bottom: 30px;
+}
+
+.content-section > p {
+  max-width: 700px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* SKILLS */
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 700px;
+}
+
+.skills-list span {
+  padding: 12px 20px;
+  border: 1px solid #38bdf8;
+  border-radius: 20px;
+}
+
+/* PROJECT */
+
+.project-card {
+  width: min(700px, 90%);
+  padding: 30px;
+  border: 1px solid #334155;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.project-card h3 {
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  line-height: 1.6;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  nav {
+    padding: 20px;
+  }
+
+  nav div {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 30px;
+  }
+
+  .hero h1 {
+    font-size: 55px;
+  }
+
+  .hero h2 {
+    font-size: 22px;
+  }
+
+  .content-section {
+    padding: 80px 25px;
+  }
+}
